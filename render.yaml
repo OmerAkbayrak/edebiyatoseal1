@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sozcuk-avi-edebiyat-oyunlari
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
